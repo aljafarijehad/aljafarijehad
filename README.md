@@ -1,9 +1,10 @@
-## Hi there 👋
+## Hi there , I'm Jehad👋
 
-<!--
-**aljafarijehad/aljafarijehad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Studetn at University of Jordan 
+Intersested in Backend & AI
 
 Here are some ideas to get you started:
+[![Future .NET Backend](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=771291&background=FF585800&width=500&height=200&lines=Future+.NET)](https://git.io/typing-svg)
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
@@ -13,4 +14,3 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
